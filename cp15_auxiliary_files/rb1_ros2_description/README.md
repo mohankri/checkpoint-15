@@ -22,4 +22,19 @@ The following instruction will start the simulation and all relevant integrated 
 The following instructions will check the state/status of controller
 
 - ros2 control list_hardware_interfaces
+  ```
+  command interfaces
+        rb1_base_controller/angular/velocity [available] [unclaimed]
+        rb1_base_controller/linear/velocity [available] [unclaimed]
+        robot_elevator_platform_joint/effort [available] [claimed]
+        robot_left_wheel_joint/velocity [available] [claimed]
+        robot_right_wheel_joint/velocity [available] [claimed]
+  state interfaces
+        robot_elevator_platform_joint/position
+        robot_elevator_platform_joint/velocity
+        robot_left_wheel_joint/position
+        robot_left_wheel_joint/velocity
+        robot_right_wheel_joint/position
+        robot_right_wheel_joint/velocity
+  ```
 - ros2 control list_controllers
