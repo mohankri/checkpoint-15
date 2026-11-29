@@ -38,3 +38,8 @@ The following instructions will check the state/status of controller
         robot_right_wheel_joint/velocity
   ```
 - ros2 control list_controllers
+  ```
+  joint_state_broadcaster joint_state_broadcaster/JointStateBroadcaster          active
+  rb1_base_controller     diff_drive_controller/DiffDriveController              active
+  elevator_controller     joint_trajectory_controller/JointTrajectoryController  active
+  ```
