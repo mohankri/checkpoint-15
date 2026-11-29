@@ -17,7 +17,6 @@ rm -rf cp15_auxiliary_files
 cd ~/ros2_ws/src
 git clone https://github.com/mohankri/checkpoint-15.git
 cd ~/ros2_ws && rm -rf build install log && colcon build && source install/setup.bash
-rm -rf cp15_auxiliary_files
 ```
 
 # Getting Started
