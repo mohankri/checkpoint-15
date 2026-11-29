@@ -34,6 +34,7 @@ The following instructions will check the state/status of controller
 - ros2 control list_hardware_interfaces
 ```
 <pre>
+Output:
 command interfaces
         rb1_base_controller/angular/velocity [available] [unclaimed]
         rb1_base_controller/linear/velocity [available] [unclaimed]
@@ -53,12 +54,12 @@ state interfaces
 - ros2 control list_controllers
 ```
 
-```text
+<pre>
+Output:
   joint_state_broadcaster joint_state_broadcaster/JointStateBroadcaster          active
   rb1_base_controller     diff_drive_controller/DiffDriveController              active
   elevator_controller     joint_trajectory_controller/JointTrajectoryController  active
-  
-```
+</pre>
 
 # Moving Robots around
 
