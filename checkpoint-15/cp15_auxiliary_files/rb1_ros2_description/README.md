@@ -5,6 +5,18 @@ This package works with Gazebo Sim.
 
 # Installation instructions
 
+Follow the following instruction to install and build rb1_ros2_description package
+
+- cd ~/ros2_ws/src
+- git clone https://github.com/mohankri/checkpoint-15.git
+- cd ~/ros2_ws && colcon build && source install/setup.bash
+
+# Getting Started
+
+The following instruction will start the simulation and all relevant integrated controller.
+
+- ros2 launch rb1_ros2_description rb1_ros2_xacro.launch.py
+
 ## Disclaimer:  
 This package only modifies/adapts files from these repositories/packages:  
 - [RobotnikAutomation/rb1_base_sim](https://github.com/RobotnikAutomation/rb1_base_sim) licensed under the BSD 2-Clause "Simplified" License
