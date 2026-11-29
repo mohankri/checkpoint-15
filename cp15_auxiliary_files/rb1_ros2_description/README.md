@@ -47,3 +47,24 @@ The following instructions will check the state/status of controller
   elevator_controller     joint_trajectory_controller/JointTrajectoryController  active
   
   ```
+
+# Moving Robots around
+
+The following commands can be used to move the robots around in loop. It will apply velocity in z axis
+```
+ros2 topic pub --rate 10 /rb1_base_controller/cmd_vel geometry_msgs/msg/TwistStamped "header:
+  stamp:
+    sec: 0
+    nanosec: 0
+  frame_id: ''
+twist:
+  linear:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  angular:
+    x: 0.0
+    y: 0.0
+    z: 0.2
+"
+```
