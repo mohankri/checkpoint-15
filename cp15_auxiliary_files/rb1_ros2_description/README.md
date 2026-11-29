@@ -62,7 +62,7 @@ Output:
 
 <pre>
 For the robot to operate rb1_base_controller or elevator_controller needs to be in active state.
-To turn the controller active, use the following command
+To turn the controller active, use the following command:
 </pre>
 
 ```
