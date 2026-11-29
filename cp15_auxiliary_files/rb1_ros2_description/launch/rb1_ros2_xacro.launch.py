@@ -92,6 +92,7 @@ def generate_launch_description():
         arguments=[
             "rb1_base_controller",
             "--controller-manager", "/controller_manager",
+            "--inactive",
         ],
         output="screen",
     )
@@ -102,6 +103,7 @@ def generate_launch_description():
         arguments=[
             "elevator_controller",
             "--controller-manager", "/controller_manager",
+            "--inactive",
         ],
         output="screen",
     )
