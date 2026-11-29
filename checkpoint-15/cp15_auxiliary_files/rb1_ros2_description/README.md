@@ -1,6 +1,9 @@
 # The rb1_ros2_description package
 
-This package contains a ROS2 robot model description for Robotnik's RB-1 mobile base.   
+This package contains ROS2 robot model description for Robotnik's RB-1 mobile base and integrate various controller to ROS2 Control.
+This package works with Gazebo Sim. 
+
+# Installation instructions
 
 ## Disclaimer:  
 This package only modifies/adapts files from these repositories/packages:  
