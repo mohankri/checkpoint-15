@@ -30,7 +30,7 @@ ros2 launch rb1_ros2_description rb1_ros2_xacro.launch.py
 
 The following instructions will check the state/status of controller
 ```
-- ros2 control list_hardware_interfaces
+ros2 control list_hardware_interfaces
 ```
 <pre>
 Output:
@@ -50,7 +50,7 @@ state interfaces
 </pre>
 
 ```
-- ros2 control list_controllers
+ros2 control list_controllers
 ```
 
 <pre>
