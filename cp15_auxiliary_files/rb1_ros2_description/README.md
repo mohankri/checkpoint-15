@@ -68,3 +68,11 @@ twist:
     z: 0.2
 "
 ```
+
+The following output will be observed after the execution of the above commend
+```
+publishing #438: geometry_msgs.msg.TwistStamped(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=0, nanosec=0), frame_id=''), twist=geometry_msgs.msg.Twist(linear=geometry_msgs.msg.Vector3(x=0.0, y=0.0, z=0.0), angular=geometry_msgs.msg.Vector3(x=0.0, y=0.0, z=0.4)))
+...
+...
+...
+```
