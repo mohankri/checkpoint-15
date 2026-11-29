@@ -26,7 +26,7 @@ The following instruction will start the simulation and all relevant integrated 
 ros2 launch rb1_ros2_description rb1_ros2_xacro.launch.py
 ```
 
-# Controller activation
+# Managing and Activating Controller
 
 The following instructions will check the state/status of controller
 ```
@@ -56,9 +56,19 @@ state interfaces
 <pre>
 Output:
   joint_state_broadcaster joint_state_broadcaster/JointStateBroadcaster          active
-  rb1_base_controller     diff_drive_controller/DiffDriveController              active
-  elevator_controller     joint_trajectory_controller/JointTrajectoryController  active
+  rb1_base_controller     diff_drive_controller/DiffDriveController              inactive
+  elevator_controller     joint_trajectory_controller/JointTrajectoryController  inactive
 </pre>
+
+<pre>
+For the robot to operate rb1_base_controller or elevator_controller needs to be in active state.
+To turn the controller active, use the following command
+</pre>
+
+```
+ros2 control set_controller_state rb1_base_controller active
+ros2 control set_controller_state elevator_controller active
+```
 
 # Moving Robots around
 
