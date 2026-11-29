@@ -1,0 +1,48 @@
+# Controller manager configuration
+controller_manager:
+  ros__parameters:
+    update_rate: 10  # Hz
+
+    ### Controllers available
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    rb1_base_controller:
+      type: diff_drive_controller/DiffDriveController
+
+    elevator_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+# DiffDriveController parameters
+rb1_base_controller:
+  ros__parameters:
+    left_wheel_names: ["robot_left_wheel_joint"]
+    right_wheel_names: ["robot_right_wheel_joint"]
+
+    wheel_separation: 0.433
+    wheel_radius: 0.0762
+
+    publish_rate: 50.0
+    odom_frame_id: odom
+    base_frame_id: robot_base_footprint
+    enable_odom_tf: true
+    open_loop: false
+    use_stamped_vel: false
+
+# Elevate Poistion Controller
+elevator_controller:
+  ros__parameters:
+    joints:
+      - robot_elevator_platform_joint
+    command_interfaces:
+      - effort
+    state_interfaces:
+      - position
+      - velocity
+    gains:
+      robot_elevator_platform_joint:
+        p: 5000.0
+        i: 500.0
+        d: 100.0
+        i_clamp: 500.0
+    
