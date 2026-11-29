@@ -7,9 +7,17 @@ This package works with Gazebo Sim.
 
 Follow the following instruction to install and build rb1_ros2_description package
 
-- cd ~/ros2_ws/src
-- git clone https://github.com/mohankri/checkpoint-15.git
-- cd ~/ros2_ws && rm -rf build install log && colcon build && source install/setup.bash
+Clean up default repo, if exists.
+```
+rm -rf cp15_auxiliary_files
+```
+
+```
+cd ~/ros2_ws/src
+git clone https://github.com/mohankri/checkpoint-15.git
+cd ~/ros2_ws && rm -rf build install log && colcon build && source install/setup.bash
+rm -rf cp15_auxiliary_files
+```
 
 # Getting Started
 
