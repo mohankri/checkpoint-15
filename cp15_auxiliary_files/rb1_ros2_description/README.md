@@ -9,6 +9,7 @@ Follow the following instruction to install and build rb1_ros2_description packa
 
 Clean up default repo, if exists.
 ```
+cd ~/ros2_ws/src
 rm -rf cp15_auxiliary_files
 ```
 
