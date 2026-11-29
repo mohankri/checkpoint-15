@@ -9,7 +9,7 @@ Follow the following instruction to install and build rb1_ros2_description packa
 
 - cd ~/ros2_ws/src
 - git clone https://github.com/mohankri/checkpoint-15.git
-- cd ~/ros2_ws && colcon build && source install/setup.bash
+- cd ~/ros2_ws && rm -rf build install log && colcon build && source install/setup.bash
 
 # Getting Started
 
