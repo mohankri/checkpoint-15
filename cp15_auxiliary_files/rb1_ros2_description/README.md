@@ -121,10 +121,11 @@ ros2 topic pub --once /elevator_controller/joint_trajectory trajectory_msgs/msg/
 ```
 Verify the output before and after when robot is moved up or down, expect the position of robot_elevator_platform_joint
 to change appropriately
-
-- ros2 topic echo /joint_states --once
-
 ```
+ros2 topic echo /joint_states --once
+```
+
+<pre>
 
 header:
   stamp:
@@ -139,4 +140,4 @@ position:
 - -9.801424987542486e-15
 - -260.93648277813435
 - 260.93648277794273
-```
+</pre>
