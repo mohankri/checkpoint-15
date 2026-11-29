@@ -17,8 +17,9 @@ The following instruction will start the simulation and all relevant integrated 
 
 - ros2 launch rb1_ros2_description rb1_ros2_xacro.launch.py
 
-## Disclaimer:  
-This package only modifies/adapts files from these repositories/packages:  
-- [RobotnikAutomation/rb1_base_sim](https://github.com/RobotnikAutomation/rb1_base_sim) licensed under the BSD 2-Clause "Simplified" License
-- [RobotnikAutomation/rb1_base_common/rb1_base_description](https://github.com/RobotnikAutomation/rb1_base_common/tree/melodic-devel/rb1_base_description), licensed under the BSD License
-- [RobotnikAutomation/robotnik_sensors],(https://github.com/RobotnikAutomation/robotnik_sensors) licensed under the BSD License
+# Controller activation
+
+The following instructions will check the state/status of controller
+
+- ros2 control list_hardware_interfaces
+- ros2 control list_controllers
