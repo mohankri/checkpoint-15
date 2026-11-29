@@ -32,7 +32,7 @@ ros2 launch rb1_ros2_description rb1_ros2_xacro.launch.py
 The following instructions will check the state/status of controller
 ```
 - ros2 control list_hardware_interfaces
-```
+```text
 
 command interfaces
         rb1_base_controller/angular/velocity [available] [unclaimed]
