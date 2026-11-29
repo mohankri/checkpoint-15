@@ -32,8 +32,8 @@ ros2 launch rb1_ros2_description rb1_ros2_xacro.launch.py
 The following instructions will check the state/status of controller
 ```
 - ros2 control list_hardware_interfaces
+```
 ```text
-
 command interfaces
         rb1_base_controller/angular/velocity [available] [unclaimed]
         rb1_base_controller/linear/velocity [available] [unclaimed]
@@ -47,15 +47,17 @@ state interfaces
         robot_left_wheel_joint/velocity
         robot_right_wheel_joint/position
         robot_right_wheel_joint/velocity
-  
-- ros2 control list_controllers
   ```
-  
+```
+- ros2 control list_controllers
+```
+
+```text
   joint_state_broadcaster joint_state_broadcaster/JointStateBroadcaster          active
   rb1_base_controller     diff_drive_controller/DiffDriveController              active
   elevator_controller     joint_trajectory_controller/JointTrajectoryController  active
   
-  ```
+```
 
 # Moving Robots around
 
