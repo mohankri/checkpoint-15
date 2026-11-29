@@ -76,3 +76,44 @@ publishing #438: geometry_msgs.msg.TwistStamped(header=std_msgs.msg.Header(stamp
 ...
 ...
 ```
+
+# Moving robot up and down
+
+The following instruction will move the robot up to 0.034 m
+
+```
+ros2 topic pub --once /elevator_controller/joint_trajectory trajectory_msgs/msg/JointTrajectory "{
+  joint_names: ['robot_elevator_platform_joint'],
+  points: [{ positions: [0.034] }]
+}"
+```
+The following instruction will move the robot down to 0.0 m
+
+```
+ros2 topic pub --once /elevator_controller/joint_trajectory trajectory_msgs/msg/JointTrajectory "{
+  joint_names: ['robot_elevator_platform_joint'],
+  points: [{ positions: [0.0] }]
+}"
+
+```
+Verify the output before and after when robot is moved up or down, expect the position of robot_elevator_platform_joint
+to change appropriately
+
+- ros2 topic echo /joint_states --once
+
+```
+
+header:
+  stamp:
+    sec: 730
+    nanosec: 700000000
+  frame_id: base_link
+name:
+- robot_elevator_platform_joint
+- robot_left_wheel_joint
+- robot_right_wheel_joint
+position:
+- -9.801424987542486e-15
+- -260.93648277813435
+- 260.93648277794273
+```
