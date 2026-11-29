@@ -126,7 +126,8 @@ ros2 topic echo /joint_states --once
 ```
 
 <pre>
-
+Output:
+        
 header:
   stamp:
     sec: 730
